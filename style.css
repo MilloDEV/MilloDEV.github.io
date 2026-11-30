@@ -310,51 +310,12 @@ body {
     margin: auto;
 
 }
-/* ========================= */
-/* REFERENCIAS CONTACTO */
-/* ========================= */
-
-.reference-contact {
-
-    margin-top: 18px;
-
-    display: flex;
-    flex-direction: column;
-
-    gap: 10px;
-
-}
-
-.reference-contact span {
-
-    display: flex;
-    align-items: center;
-
-    gap: 10px;
-
-    color: #64748b;
-
-    font-size: 0.95rem;
-
-}
-
-.reference-contact i {
-
-    color: #2563eb;
-
-    font-size: 0.95rem;
-
-}
 .cert-content a:hover {
 
     transform: translateY(-2px);
 
 }
-.reference-card {
 
-    transition: 0.3s ease;
-
-}
 /* ========================= */
 /* CERTIFICACIONES DARK MODE */
 /* ========================= */
@@ -394,14 +355,7 @@ body {
 
 }
 
-.reference-card:hover {
 
-    transform: translateY(-5px);
-
-    box-shadow:
-    0 15px 40px rgba(37,99,235,0.12);
-
-}
 .sidebar nav {
 
     margin-top: 20px;
@@ -599,27 +553,6 @@ body {
     margin-bottom: 10px;
 }
 
-/* SKILLS */
-
-.skills-grid {
-
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-    gap: 25px;
-
-}
-
-.skills-grid img {
-
-    width: 70px;
-    margin: auto;
-    transition: 0.3s;
-
-}
-
-.skills-grid img:hover {
-    transform: scale(1.1);
-}
 
 /* TAGS */
 
@@ -640,24 +573,6 @@ body {
 
 }
 
-/* REFERENCES */
-
-.references {
-
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
-
-}
-
-.reference-card {
-
-    background: white;
-    padding: 25px;
-    border-radius: 18px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-
-}
 
 /* ANIMACIONES */
 
@@ -685,8 +600,7 @@ body {
 
 }
 
-.dark-mode .card,
-.dark-mode .reference-card {
+.dark-mode .card{
 
     background: #0f172a;
     color: white;
@@ -874,18 +788,232 @@ body {
 
     }
 
-    .skills-grid {
-
-        grid-template-columns:
-        repeat(2, 1fr);
-
-    }
-
-    .references {
-
-        grid-template-columns: 1fr;
-
-    }
     
 
+    
+    
+
+}
+/* ========================= */
+/* ACTUALIZACIÓN 2026: PRÁCTICA Y PROYECTOS */
+/* ========================= */
+
+.sidebar {
+    overflow-y: auto;
+}
+
+
+.projects-grid,
+.skills-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.projects-grid .card,
+.skills-cards .card {
+    margin-bottom: 0;
+}
+
+.project-mini {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s ease;
+}
+
+.project-mini:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(37, 99, 235, 0.12);
+}
+
+.project-mini > i {
+    font-size: 1.4rem;
+    color: #2563eb;
+}
+
+.project-mini h3 {
+    margin-bottom: 0;
+}
+
+.project-mini p {
+    color: #64748b;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.mini-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.mini-tags span {
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: rgba(37, 99, 235, 0.08);
+    color: #1d4ed8;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+
+.dark-mode .project-mini p {
+    color: #cbd5e1;
+}
+
+.dark-mode .mini-tags span {
+    background: rgba(37, 99, 235, 0.18);
+    color: #60a5fa;
+}
+
+/* ========================= */
+/* HABILIDADES CON ÍCONOS */
+/* ========================= */
+
+.skill-card h3 {
+    margin-bottom: 16px;
+}
+
+.skill-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px 6px 6px;
+    border-radius: 12px;
+    background: #f1f5f9;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #1e293b;
+    transition: 0.25s ease;
+}
+
+.skill-chip.no-icon {
+    padding: 6px 12px;
+}
+
+.skill-chip img {
+    width: 30px;
+    height: 30px;
+    padding: 4px;
+    border-radius: 8px;
+    background: white;
+    object-fit: contain;
+}
+
+.skill-chip:hover {
+    transform: translateY(-2px);
+    background: rgba(37, 99, 235, 0.10);
+}
+
+.dark-mode .skill-chip {
+    background: rgba(255, 255, 255, 0.06);
+    color: #e2e8f0;
+}
+
+.dark-mode .skill-chip:hover {
+    background: rgba(37, 99, 235, 0.22);
+}
+
+
+/* ========================= */
+/* INTERESES */
+/* ========================= */
+
+.card p + p {
+    margin-top: 12px;
+}
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.interest-item {
+    padding: 22px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.interest-item:hover {
+    transform: translateY(-4px);
+}
+
+.interest-item i {
+    font-size: 1.3rem;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.interest-item h3 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.interest-item p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #64748b;
+}
+
+.dark-mode .interest-item {
+    background: #0f172a;
+}
+
+.dark-mode .interest-item p {
+    color: #cbd5e1;
+}
+
+
+/* ========================= */
+/* BOTONES SUPERIORES EN MODO OSCURO */
+/* ========================= */
+
+.icon-btn {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    color: #2563eb;
+}
+
+.dark-mode .icon-btn {
+    background: #1e293b;
+    color: #facc15;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.dark-mode .icon-btn:hover {
+    background: #334155;
+}
+
+.dark-mode a.icon-btn {
+    color: #e2e8f0;
+}
+
+.projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.dark-mode .description {
+    color: #cbd5e1;
 }

@@ -7,6 +7,23 @@
 
     <title>Rubén Castro | Portafolio</title>
 
+    <!-- VISTA PREVIA AL COMPARTIR EL ENLACE -->
+    <meta name="description" content="Portafolio de Rubén Miguel Castro Villegas, Ingeniero en Sistemas Computacionales: desarrollo web, bases de datos y análisis de datos.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CR">
+    <meta property="og:title" content="Rubén Castro | Ingeniero en Sistemas Computacionales">
+    <meta property="og:description" content="Portafolio de Rubén Miguel Castro Villegas, Ingeniero en Sistemas Computacionales: desarrollo web, bases de datos y análisis de datos.">
+    <meta property="og:url" content="https://millodev.github.io/">
+    <meta property="og:image" content="https://millodev.github.io/vista-previa.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://millodev.github.io/vista-previa.jpg">
+
+    <!-- ÍCONO DE LA PESTAÑA -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+
     <link rel="stylesheet" href="style.css">
 
     <!-- Fuente -->
@@ -24,12 +41,12 @@
     <!-- BOTONES -->
     <div class="top-buttons">
 
-        <button id="toggleTheme" class="icon-btn">
-            🌙
+        <button id="toggleTheme" class="icon-btn" title="Cambiar modo">
+            <i class="fa-solid fa-moon"></i>
         </button>
 
-        <a href="CVRubenCV.pdf" download class="icon-btn">
-            📁​
+        <a href="CVRubenCV.pdf" download class="icon-btn" title="Descargar CV">
+            <i class="fa-solid fa-file-arrow-down"></i>
         </a>
 
     </div>
@@ -55,7 +72,6 @@
             </div>
 
             <nav>
-<nav>
 
     <a href="#sobre-mi">
         <i class="fa-regular fa-user"></i>
@@ -65,6 +81,11 @@
     <a href="#experiencia">
         <i class="fa-solid fa-briefcase"></i>
         Experiencia
+    </a>
+
+    <a href="#proyectos">
+        <i class="fa-solid fa-diagram-project"></i>
+        Proyectos
     </a>
 
     <a href="#educacion">
@@ -92,12 +113,6 @@
         Certificaciones
     </a>
 
-    <a href="#referencias">
-        <i class="fa-solid fa-users"></i>
-        Referencias
-    </a>
-
-</nav>
 
             </nav>
 
@@ -135,13 +150,13 @@
 </div>
 
                     <p class="description">
-                       Egresado de Ingeniería en Sistemas Computacionales (99% completado) con conocimientos en desarrollo web, 
-                       bases de datos, redes y soporte técnico. 
-                       Destaco por el aprendizaje autónomo, 
-                       la adaptabilidad y la resolución de problemas.
+                       Ingeniero en Sistemas Computacionales con experiencia en desarrollo de software, bases de datos
+                       y análisis de información. He trabajado en desarrollo web full stack, integración de API y
+                       reportería, y cuento con casi dos años de experiencia en coordinación operativa, control de
+                       inventarios y elaboración de reportes con Excel y Power BI.
 
-                       He desarrollado proyectos en tecnologías como Python, Java, HTML, CSS, JavaScript y SQL, además de experiencia en coordinación operativa, control de inventarios y análisis de información con Excel y Power BI. Busco seguir creciendo profesionalmente aportando soluciones tecnológicas eficientes.
-
+                       Esa combinación me permite entender tanto la parte técnica como el negocio detrás de cada
+                       solución. Destaco por el aprendizaje autónomo, la adaptabilidad y la resolución de problemas.
                     </p>
 
                     <div class="socials">
@@ -180,58 +195,30 @@
 
                 <h2 class="section-title">Experiencia</h2>
 
-                <div class="card">
+                <div class="card experience-card">
 
-                    <h3>Lenguajes</h3>
-                    <p>Java | Python | HTML | CSS | JavaScript</p>
+                    <h3>Desarrollador de Software (Práctica Profesional)</h3>
 
-                </div>
+                    <p>
+                        S&amp;G Solutions · Panal 360
+                    </p>
 
-                <div class="card">
+                    <div class="experience-footer">
 
-                    <h3>Microsoft Office</h3>
-                    <p>Teams | Word | Excel | PowerPoint | Outlook | Power BI</p>
+                        <span class="experience-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            Septiembre – Diciembre 2026
+                        </span>
 
-                </div>
+                        <a href="experiencia-syg-solutions.html" class="experience-link">
+                            Ver experiencia
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
 
-                <div class="card">
-
-                    <h3>Base de Datos</h3>
-                    <p>SQL | MySQL | Diseño relacional | Estandarización</p>
-
-                </div>
-
-                <div class="card">
-
-                    <h3>Redes y Sistemas</h3>
-                    <p>Cisco Packet Tracer | TCP/IP | VLANs | DHCP | Windows</p>
+                    </div>
 
                 </div>
 
-               <div class="card experience-card">
-
-    <h3>Coordinador Operativo</h3>
-
-    <p>
-        Agroconsorcio Alvarado & Alvarado SRL
-    </p>
-
-    <div class="experience-footer">
-
-        <span class="experience-date">
-            <i class="fa-regular fa-calendar"></i>
-            Octubre 2024 – Mayo 2026
-        </span>
-
-        <a href="experiencia-agroconsorcio.html" class="experience-link">
-            Ver experiencia
-            <i class="fa-solid fa-arrow-right"></i>
-        </a>
-
-    </div>
-
-</div>
-         
         <div class="card experience-card">
 
     <h3>Analista de Operaciones</h3>
@@ -256,6 +243,69 @@
 
 </div>
 
+               <div class="card experience-card">
+
+    <h3>Coordinador Operativo</h3>
+
+    <p>
+        Agroconsorcio Alvarado & Alvarado SRL
+    </p>
+
+    <div class="experience-footer">
+
+        <span class="experience-date">
+            <i class="fa-regular fa-calendar"></i>
+            Octubre 2024 – Mayo 2026
+        </span>
+
+        <a href="experiencia-agroconsorcio.html" class="experience-link">
+            Ver experiencia
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+
+            </section>
+
+            <!-- PROYECTOS -->
+            <section class="section reveal" id="proyectos">
+
+                <h2 class="section-title">Proyectos destacados</h2>
+
+                <div class="projects-grid">
+
+                    <div class="card project-mini">
+                        <i class="fa-solid fa-chart-column"></i>
+                        <h3>Reportería de datos</h3>
+                        <p>Aplicación de escritorio en Python que une tiquetes y horas de Jira y Tempo en tableros con filtros y exportación a Excel.</p>
+                        <div class="mini-tags"><span>Python</span><span>API REST</span><span>Excel</span></div>
+                    </div>
+
+                    <div class="card project-mini">
+                        <i class="fa-solid fa-globe"></i>
+                        <h3>Portafolio web</h3>
+                        <p>Este sitio, hecho desde cero sin frameworks: diseño responsivo, modo oscuro y animaciones.</p>
+                        <div class="mini-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    </div>
+
+                    <div class="card project-mini">
+                        <i class="fa-solid fa-database"></i>
+                        <h3>Sistema de bases de datos</h3>
+                        <p>Esquema relacional normalizado, consultas complejas, procedimientos almacenados y reportes para un caso de negocio real.</p>
+                        <div class="mini-tags"><span>SQL</span><span>MySQL</span><span>Modelado ER</span></div>
+                    </div>
+
+                    <div class="card project-mini">
+                        <i class="fa-solid fa-network-wired"></i>
+                        <h3>Simulación de red corporativa</h3>
+                        <p>Topología con enrutamiento estático, DHCP y VLANs, y diagnóstico de fallas.</p>
+                        <div class="mini-tags"><span>Cisco Packet Tracer</span><span>TCP/IP</span><span>VLANs</span></div>
+                    </div>
+
+                </div>
+
             </section>
 
             <!-- EDUCACION -->
@@ -264,6 +314,22 @@
     <h2 class="section-title">
         Educación
     </h2>
+
+    <div class="card">
+
+        <h3>
+            Bachillerato en Ingeniería en Sistemas Computacionales
+        </h3>
+
+        <p>
+            Universidad Latina de Costa Rica
+        </p>
+
+        <span class="date">
+            2023 - 2026 · Práctica Profesional Supervisada completada
+        </span>
+
+    </div>
 
     <div class="card">
 
@@ -281,22 +347,6 @@
 
     </div>
 
-    <div class="card">
-
-        <h3>
-            Ingeniería en Sistemas Computacionales
-        </h3>
-
-        <p>
-            Universidad Latina de Costa Rica
-        </p>
-
-        <span class="date">
-            2023 - Actualidad (99% completado)
-        </span>
-
-    </div>
-
 </section>
 
             <!-- HABILIDADES -->
@@ -304,20 +354,77 @@
 
                 <h2 class="section-title">Habilidades</h2>
 
-                <div class="skills-grid">
+                <div class="skills-cards">
 
-                    <img src="java.png">  
-                    <img src="apache.png"> 
-                    <img src="html.png">
-                    <img src="css.png">
-                    <img src="js.png">
-                    <img src="mysql.png">
-                    <img src="office.png">
-                    <img src="excel.png">
-                    <img src="powerpoint.png">
-                    <img src="windows.png">
-                    <img src="POWERBI.png">
-                    <img src="cisco.png">
+                    <div class="card skill-card">
+                        <h3>Desarrollo web</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><img src="iconos/vuejs.svg" alt="">Vue.js</span>
+                            <span class="skill-chip"><img src="iconos/nestjs.svg" alt="">NestJS</span>
+                            <span class="skill-chip"><img src="iconos/nodejs.svg" alt="">Node.js</span>
+                            <span class="skill-chip"><img src="iconos/javascript.svg" alt="">JavaScript</span>
+                            <span class="skill-chip"><img src="iconos/html5.svg" alt="">HTML</span>
+                            <span class="skill-chip"><img src="iconos/css3.svg" alt="">CSS</span>
+                            <span class="skill-chip"><img src="iconos/swagger.svg" alt="">Swagger</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3>Lenguajes</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><img src="iconos/python.svg" alt="">Python</span>
+                            <span class="skill-chip"><img src="iconos/java.svg" alt="">Java</span>
+                            <span class="skill-chip"><img src="iconos/javascript.svg" alt="">JavaScript</span>
+                            <span class="skill-chip no-icon">SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3>Bases de datos</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><img src="iconos/mysql.svg" alt="">MySQL</span>
+                            <span class="skill-chip no-icon">Migraciones y ORM</span>
+                            <span class="skill-chip no-icon">Diseño relacional</span>
+                            <span class="skill-chip no-icon">Normalización</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3>Herramientas y metodologías</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><img src="iconos/git.svg" alt="">Git</span>
+                            <span class="skill-chip"><img src="iconos/github.svg" alt="">GitHub</span>
+                            <span class="skill-chip"><img src="iconos/jira.svg" alt="">Jira</span>
+                            <span class="skill-chip"><img src="iconos/amazonwebservices.svg" alt="">AWS</span>
+                            <span class="skill-chip"><img src="apache.png" alt="">NetBeans</span>
+                            <span class="skill-chip no-icon">Scrum</span>
+                            <span class="skill-chip no-icon">Tempo</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3>Datos y Office</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><img src="POWERBI.png" alt="">Power BI</span>
+                            <span class="skill-chip"><img src="excel.png" alt="">Excel</span>
+                            <span class="skill-chip"><img src="office.png" alt="">Word</span>
+                            <span class="skill-chip"><img src="powerpoint.png" alt="">PowerPoint</span>
+                            <span class="skill-chip no-icon">Outlook</span>
+                            <span class="skill-chip no-icon">Teams</span>
+                            <span class="skill-chip no-icon">AX</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3>Redes y sistemas</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><img src="cisco.png" alt="">Cisco Packet Tracer</span>
+                            <span class="skill-chip"><img src="windows.png" alt="">Windows</span>
+                            <span class="skill-chip no-icon">TCP/IP</span>
+                            <span class="skill-chip no-icon">VLANs</span>
+                            <span class="skill-chip no-icon">DHCP</span>
+                        </div>
+                    </div>
 
                 </div>
 
@@ -330,9 +437,56 @@
 
                 <div class="card">
                     <p>
-                       Apasionado por la tecnología, el desarrollo web y el aprendizaje continuo. Disfruto trabajar en proyectos tecnológicos, explorar nuevas herramientas y fortalecer constantemente mis habilidades técnicas y profesionales. Me interesa el crecimiento dentro del área de sistemas, la innovación y la búsqueda de soluciones eficientes mediante la tecnología.
-
+                        Me apasiona construir soluciones que resuelvan problemas reales. Mi recorrido me ha llevado
+                        por el desarrollo web, las bases de datos, las redes y el análisis de información, y en cada
+                        etapa he confirmado que lo que más disfruto es entender cómo funciona un proceso y encontrar
+                        la forma de mejorarlo con tecnología.
                     </p>
+                    <p>
+                        Mi experiencia en operaciones agrícolas e industriales me dio una mirada práctica: sé lo que
+                        significa depender de un buen reporte o de un dato confiable para tomar decisiones. Por eso me
+                        interesa especialmente el punto donde se unen el software y el negocio.
+                    </p>
+                </div>
+
+                <div class="interests-grid">
+
+                    <div class="interest-item">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <h3>Desarrollo full stack</h3>
+                        <p>Crear aplicaciones completas, desde la base de datos y la API hasta la interfaz.</p>
+                    </div>
+
+                    <div class="interest-item">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        <h3>Datos y reportería</h3>
+                        <p>Convertir información dispersa en tableros claros que ayuden a decidir.</p>
+                    </div>
+
+                    <div class="interest-item">
+                        <i class="fa-solid fa-plug"></i>
+                        <h3>Integración y automatización</h3>
+                        <p>Conectar sistemas por medio de API y eliminar tareas manuales repetitivas.</p>
+                    </div>
+
+                    <div class="interest-item">
+                        <i class="fa-solid fa-robot"></i>
+                        <h3>Inteligencia artificial</h3>
+                        <p>Aplicar agentes y asistentes de IA a necesidades concretas de los usuarios.</p>
+                    </div>
+
+                    <div class="interest-item">
+                        <i class="fa-solid fa-seedling"></i>
+                        <h3>Tecnología para el agro</h3>
+                        <p>Llevar herramientas digitales a la gestión agrícola, un sector que conozco de cerca.</p>
+                    </div>
+
+                    <div class="interest-item">
+                        <i class="fa-solid fa-book-open"></i>
+                        <h3>Aprendizaje continuo</h3>
+                        <p>Explorar nuevas herramientas y frameworks y fortalecer mis bases técnicas.</p>
+                    </div>
+
                 </div>
 
             </section>
@@ -344,12 +498,22 @@
 
                 <div class="tags">
 
-                    <span>Inglés avanzado</span>
-                    <span>Licencia B1</span>
-                    <span>Trabajo bajo presión</span>
+                    <span>Resolución de problemas</span>
+                    <span>Pensamiento analítico</span>
+                    <span>Aprendizaje autónomo</span>
+                    <span>Adaptabilidad</span>
+                    <span>Trabajo en equipo ágil (Scrum)</span>
                     <span>Comunicación asertiva</span>
                     <span>Liderazgo</span>
-                    <span>Visa Americana</span>
+                    <span>Trabajo bajo presión</span>
+                    <span>Organización y gestión del tiempo</span>
+                    <span>Atención al detalle</span>
+                    <span>Orientación a resultados</span>
+                    <span>Documentación técnica</span>
+                    <span>Atención al cliente</span>
+                    <span>Inglés avanzado</span>
+                    <span>Licencia B1</span>
+                    <span>Visa americana</span>
 
                 </div>
 
@@ -410,117 +574,7 @@
 
 </section>
 
-           <!-- REFERENCIAS -->
-
-<section class="section reveal" id="referencias">
-
-    <h2 class="section-title">
-        Referencias
-    </h2>
-
-    <div class="references">
-
-        <!-- REFERENCIA 1 -->
-
-        <div class="reference-card">
-
-            <h3>
-                Ing. Didier Castro Parajeles
-            </h3>
-
-            <p>
-                Gerente de Producción
-            </p>
-
-            <p>
-                Piñera Parismina
-            </p>
-
-            <div class="reference-contact">
-
-                <span>
-                    <i class="fa-solid fa-phone"></i>
-                    +506 8502-3431
-                </span>
-
-                <span>
-                    <i class="fa-solid fa-envelope"></i>
-                    dcastro@caribe.cr
-                </span>
-
-            </div>
-
-        </div>
-
-        <!-- REFERENCIA 2 -->
-
-        <div class="reference-card">
-
-            <h3>
-                Josué Serrano López
-            </h3>
-
-            <p>
-                Supervisor de Producción
-            </p>
-
-            <p>
-                Trobanex LTD
-            </p>
-
-            <div class="reference-contact">
-
-                <span>
-                    <i class="fa-solid fa-phone"></i>
-                    +506 8427-0339
-                </span>
-
-                <span>
-                    <i class="fa-solid fa-envelope"></i>
-                    Josueserra11@gmail.com
-                </span>
-
-            </div>
-
-        </div>
-
-        <!-- REFERENCIA 3 -->
-
-        <div class="reference-card">
-
-            <h3>
-                Ing. Waldy Brenes Mena
-            </h3>
-
-            <p>
-                Gerente Comercial Corporativo
-            </p>
-
-            <p>
-                Tilawa Agro
-            </p>
-
-            <div class="reference-contact">
-
-                <span>
-                    <i class="fa-solid fa-phone"></i>
-                    +506 8319-3523
-                </span>
-
-                <span>
-                    <i class="fa-solid fa-envelope"></i>
-                    wbrenes@tilawagroup.com
-                </span>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-        </main>
+</main>
 
     </div>
 

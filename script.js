@@ -151,6 +151,27 @@ if (savedTheme === "dark") {
 }
 
 
+// Ícono del botón: luna en modo claro, sol en modo oscuro
+
+function updateThemeIcon() {
+
+    const btn = document.getElementById("toggleTheme");
+
+    if (!btn) {
+        return;
+    }
+
+    const isDark = document.body.classList.contains("dark-mode");
+
+    btn.innerHTML = isDark
+        ? '<i class="fa-solid fa-sun"></i>'
+        : '<i class="fa-solid fa-moon"></i>';
+
+}
+
+updateThemeIcon();
+
+
 // Cambiar tema
 
 if (toggleTheme) {
@@ -174,29 +195,8 @@ if (toggleTheme) {
 
         }
 
+        updateThemeIcon();
+
     });
 
 }
-
-
-// =========================================================
-// CLOSE MENU MOBILE
-// =========================================================
-
-navLinks.forEach(link => {
-
-    link.addEventListener("click", () => {
-
-        if (window.innerWidth < 768) {
-
-            if (sidebar) {
-
-                sidebar.classList.remove("active");
-
-            }
-
-        }
-
-    });
-
-});

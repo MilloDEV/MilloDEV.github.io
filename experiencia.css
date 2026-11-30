@@ -275,28 +275,20 @@
     color: white;
 }
 
-.dark-mode .experience-card,
-.dark-mode .learning-item {
+.dark-mode .experience-card{
     background: #0f172a;
     color: white;
 }
 
-.dark-mode .experience-section-title {
-    color: white;
-}
 
 .dark-mode .experience-list li {
     color: #cbd5e1;
 }
 
-.dark-mode .experience-hero .hero-text h2,
-.dark-mode .experience-company {
+.dark-mode .experience-hero .hero-text h2{
     color: #94a3b8;
 }
 
-.dark-mode .experience-intro {
-    color: #cbd5e1;
-}
 
 .dark-mode .exit-card h3 {
     color: white;
@@ -311,6 +303,90 @@
     border-color: rgba(37, 99, 235, 0.25);
     color: #60a5fa;
 }
+
+
+/* =========================================================
+   PRÁCTICA PROFESIONAL: TARJETAS DE PROYECTO
+========================================================= */
+
+.project-card > p {
+    margin: 16px 0 6px;
+    color: #334155;
+    line-height: 1.7;
+}
+
+.project-head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.project-head h3 {
+    margin: 2px 0 0;
+    font-size: 1.3rem;
+}
+
+.project-kicker {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #2563eb;
+}
+
+.project-card .tools-tags {
+    margin-top: 18px;
+}
+
+
+/* =========================================================
+   PRÁCTICA PROFESIONAL: LÍNEA DE TIEMPO
+========================================================= */
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 14px;
+
+    padding: 22px;
+    border-radius: 18px;
+
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.timeline-step {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.timeline-item h3 {
+    margin-bottom: 6px;
+    font-size: 1.05rem;
+}
+
+.timeline-item p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #64748b;
+}
+
+
+.dark-mode .timeline-item {
+    background: #0f172a;
+}
+
+.dark-mode .project-card > p,
+.dark-mode .timeline-item p{
+    color: #cbd5e1;
+}
+
 
 /* =========================================================
    RESPONSIVE
@@ -362,4 +438,7 @@
         justify-content: center;
     }
 
+}
+.experience-page .card p + p {
+    margin-top: 12px;
 }
