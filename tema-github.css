@@ -1,0 +1,348 @@
+/* =========================================================
+   TEMA GITHUB
+   Paleta inspirada en GitHub (oscuro y claro).
+   Se carga DESPUÉS de style.css y experiencia.css.
+   Para cambiar el color de acento, edita --accent.
+========================================================= */
+
+/* ---------- MODO CLARO (GitHub Light) ---------- */
+body {
+    --bg: #eef1f5;
+    --surface: #f7f8fa;
+    --surface-2: #e3e7ec;
+    --border: #d0d7de;
+    --text: #1f2328;
+    --muted: #656d76;
+    --accent: #0969da;
+    --accent-soft: rgba(9, 105, 218, 0.10);
+    --link: #0969da;
+    --btn: #0969da;
+    --btn-hover: #0860ca;
+    --sidebar: #0d1117;
+    --sidebar-border: #30363d;
+    --sidebar-accent: #58a6ff;
+    --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+/* ---------- MODO OSCURO (GitHub Dark) ---------- */
+body.dark-mode {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --surface-2: #21262d;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --accent-soft: rgba(56, 139, 253, 0.15);
+    --link: #58a6ff;
+    --btn: #1f6feb;
+    --btn-hover: #388bfd;
+    --sidebar: #010409;
+    --sidebar-border: #21262d;
+    --sidebar-accent: #58a6ff;
+}
+
+
+/* =========================================================
+   BASE
+========================================================= */
+
+:root body,
+:root body.dark-mode {
+    background: var(--bg);
+    color: var(--text);
+}
+
+:root .description,
+:root .hero-info,
+:root .experience-date,
+:root .project-mini p,
+:root .interest-item p,
+:root .timeline-item p,
+:root .project-card > p,
+:root .experience-list li,
+:root .exit-card p,
+:root .experience-hero .hero-text h2 {
+    color: var(--muted);
+}
+
+:root .card h3,
+:root .cert-content h3,
+:root .exit-card h3,
+:root .section-title,
+:root .hero h1 {
+    color: var(--text);
+}
+
+:root .hero h2,
+:root .date,
+:root .hero-info i,
+:root .experience-date i,
+:root .project-mini > i,
+:root .interest-item i,
+:root .experience-list li i,
+:root .experience-label,
+:root .project-kicker,
+:root .timeline-step {
+    color: var(--accent);
+}
+
+/* Toque de desarrollador: etiquetas y fechas en monoespaciada */
+:root .experience-label,
+:root .project-kicker,
+:root .timeline-step,
+:root .date,
+:root .experience-date,
+:root .hero-info {
+    font-family: var(--mono);
+    letter-spacing: 0;
+}
+
+:root .section-title::before {
+    content: "# ";
+    font-family: var(--mono);
+    color: var(--accent);
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   TARJETAS (estilo GitHub: plano, borde fino, sin sombra)
+========================================================= */
+
+:root .card,
+:root .cert-card,
+:root .interest-item,
+:root .timeline-item {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+:root .project-mini:hover,
+:root .cert-card:hover,
+:root .interest-item:hover {
+    border-color: var(--accent);
+    box-shadow: none;
+}
+
+:root .experience-footer {
+    border-top: 1px solid var(--border);
+}
+
+:root .experience-list li {
+    border-bottom: 1px solid var(--border);
+}
+
+:root .cert-card img {
+    border: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+:root .sidebar,
+:root body.dark-mode .sidebar {
+    background: var(--sidebar);
+    border-right: 1px solid var(--sidebar-border);
+}
+
+:root .profile img {
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+:root .profile h2 {
+    color: #e6edf3;
+}
+
+:root .profile p {
+    color: #8b949e;
+}
+
+:root .sidebar nav a {
+    color: #c9d1d9;
+    border-radius: 8px;
+}
+
+:root .sidebar nav a:hover {
+    background: #161b22;
+    color: #ffffff;
+}
+
+:root .active-link {
+    background: #161b22;
+    color: #ffffff !important;
+    box-shadow: inset 3px 0 0 var(--sidebar-accent);
+}
+
+
+/* =========================================================
+   BOTONES
+========================================================= */
+
+:root .socials a {
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+:root .socials a:hover {
+    border-color: var(--muted);
+    box-shadow: none;
+}
+
+:root .socials a:first-child {
+    background: var(--btn);
+    border-color: rgba(240, 246, 252, 0.1);
+    color: #ffffff;
+}
+
+:root .socials a:first-child:hover {
+    background: var(--btn-hover);
+}
+
+:root .cert-content a,
+:root .back-button,
+:root body.dark-mode .cert-content a {
+    background: var(--btn);
+    color: #ffffff;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+:root .cert-content a:hover,
+:root .back-button:hover {
+    background: var(--btn-hover);
+    box-shadow: none;
+}
+
+:root .icon-btn,
+:root body.dark-mode .icon-btn {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+:root .icon-btn:hover,
+:root body.dark-mode .icon-btn:hover {
+    background: var(--surface-2);
+}
+
+:root body.dark-mode #toggleTheme {
+    color: #e3b341;
+}
+
+:root .menu-toggle {
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+:root .experience-link {
+    color: var(--link);
+}
+
+:root .experience-link:hover {
+    color: var(--link);
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   ETIQUETAS Y CHIPS
+========================================================= */
+
+:root .tags span {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 2em;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+:root .mini-tags span,
+:root .tools-tags span {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid transparent;
+    font-family: var(--mono);
+}
+
+:root .tools-tags span:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+:root .skill-chip {
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+:root .skill-chip:hover {
+    background: var(--surface-2);
+    border-color: var(--muted);
+}
+
+:root .skill-chip img {
+    background: #ffffff;
+    border-radius: 6px;
+}
+
+:root .detail-icon,
+:root .exit-icon {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 8px;
+}
+
+
+/* =========================================================
+   PÁGINA 404
+========================================================= */
+
+:root body .error-number,
+:root body .error-icon {
+    color: var(--accent);
+    font-family: var(--mono);
+}
+
+:root body .error-container h1 {
+    color: var(--text);
+}
+
+:root body .error-container p {
+    color: var(--muted);
+}
+
+:root body .error-button {
+    background: var(--btn);
+    border-radius: 8px;
+}
+
+:root body .error-button:hover {
+    background: var(--btn-hover);
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   INTERESES: 3 + 3 en escritorio
+========================================================= */
+
+@media (min-width: 1100px) {
+    :root .interests-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

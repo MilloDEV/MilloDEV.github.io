@@ -18,6 +18,7 @@
 
     <!-- CSS DE EXPERIENCIAS -->
     <link rel="stylesheet" href="experiencia.css">
+    <link rel="stylesheet" href="tema-github.css">
 
     <!-- GOOGLE FONTS -->
     <link
@@ -284,7 +285,7 @@
         const savedTheme =
             localStorage.getItem("theme");
 
-        if (savedTheme === "dark") {
+        if (savedTheme !== "light") {
 
             document.body.classList.add("dark-mode");
 
