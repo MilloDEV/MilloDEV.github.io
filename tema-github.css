@@ -98,13 +98,6 @@ body.dark-mode {
     letter-spacing: 0;
 }
 
-:root .section-title::before {
-    content: "# ";
-    font-family: var(--mono);
-    color: var(--accent);
-    font-weight: 500;
-}
-
 
 /* =========================================================
    TARJETAS (estilo GitHub: plano, borde fino, sin sombra)
