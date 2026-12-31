@@ -74,7 +74,9 @@ navLinks.forEach(link => {
 // TYPEWRITER
 // =========================================================
 
-const text = "Ingeniero en Sistemas Computacionales";
+const text =
+    (window.RC_TYPEWRITER && window.RC_TYPEWRITER[window.RC_LANG]) ||
+    "Ingeniero en Sistemas Computacionales";
 
 const typewriter = document.getElementById("typewriter");
 
@@ -82,9 +84,11 @@ let i = 0;
 
 function typingEffect() {
 
-    if (!typewriter) {
+    if (!typewriter || window.RC_TYPE_DONE) {
         return;
     }
+
+    window.RC_TYPE_STARTED = true;
 
     if (i < text.length) {
 

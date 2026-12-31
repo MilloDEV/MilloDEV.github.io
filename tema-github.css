@@ -339,3 +339,16 @@ body.dark-mode {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+
+/* =========================================================
+   BOTÓN DE IDIOMA (EN / ES)
+========================================================= */
+
+:root .lang-btn {
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
